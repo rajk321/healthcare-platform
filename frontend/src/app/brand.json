@@ -1,0 +1,22 @@
+{
+    "colors": {
+        "primary": {
+            "navy": "#1A3673",
+            "cyan": "#44B8F3",
+            "white": "#FFFFFF",
+            "textDark": "#231E33"
+        },
+        "secondary": {
+            "turquoise": "#00BBBA",
+            "terraCotta": "#E3725F"
+        },
+        "accessibleText": {
+            "cyan": "#0C7DB6",
+            "turquoise": "#028283",
+            "terraCotta": "#D04348"
+        }
+    },
+    "typography": {
+        "primary": "Custom Sans, Arial, sans-serif"
+    }
+}

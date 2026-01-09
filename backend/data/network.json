@@ -1,0 +1,8 @@
+{
+    "subject": "Out-of-Network Leakage",
+    "insight": "12 Providers in SE Region paid GB rates (Global) instead of CB (Code-Based).",
+    "impact": "+$6.2 PMPM.",
+    "actions": [
+        "Trigger Intervention"
+    ]
+}

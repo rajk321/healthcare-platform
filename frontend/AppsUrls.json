@@ -1,0 +1,514 @@
+{
+    "application_map": [
+        {
+            "category": "TREND & INSIGHTS",
+            "apps": [
+                {
+                    "app_name": "Executive",
+                    "children": [
+                        {
+                            "name": "Main",
+                            "url": "https://coc.dev.internal.das/cocwp/ExecutiveDashboard",
+                            "key": "NA"
+                        }
+                    ]
+                },
+                {
+                    "app_name": "Financial Executive",
+                    "children": [
+                        {
+                            "name": "Main",
+                            "url": "https://app.powerbi.com/groups/ec00d121-dbb9-4d54-b290-f977fd81f14d/reports/21381fe3-4aa7-43a5-a366-58b48cb12d1a/c9dd65beedc0dac82e60?experience=power-bi",
+                            "key": "NA"
+                        }
+                    ]
+                },
+                {
+                    "app_name": "Restated Financial",
+                    "children": [
+                        {
+                            "group": "Restated Financial Dashboards",
+                            "items": [
+                                {
+                                    "name": "Commercial",
+                                    "url": "https://app.powerbi.com/groups/me/apps/ec71eb77-7e02-45d6-95ea-981412d42ffe/reports/7199b937-4320-4fa1-9b4c-2aa845ea6399/ReportSection117a2e3ba184e0062edc?chromeless=1&experience=power-bi",
+                                    "key": "RFR_COMM"
+                                },
+                                {
+                                    "name": "Medicaid",
+                                    "url": "https://app.powerbi.com/groups/me/apps/acffec93-80ce-46c2-afd6-827743cd8f82/reports/2a86a1f1-cf3f-4e2e-936c-96042ac8a94a/ReportSection117a2e3ba184e0062edc?chromeless=1&experience=power-bi",
+                                    "key": "RFR_MEDD"
+                                },
+                                {
+                                    "name": "Medicare ",
+                                    "url": "https://app.powerbi.com/groups/me/apps/d4be157a-45c3-4881-a9dc-90c47fa58ded/reports/9fb7ecbf-32a5-4836-b99b-0f97cc4ead05/ReportSection117a2e3ba184e0062edc?chromeless=1&experience=power-bi",
+                                    "key": "RFR_MEDC"
+                                },
+                                {
+                                    "name": "FGS",
+                                    "url": "https://app.powerbi.com/groups/me/apps/aed37e92-abfa-49c7-9601-f4298208a1cd/reports/702a3c66-4f82-4e74-bcb4-1959da4072b6/ReportSectionabad0cf30c2a80b95667?chromeless=1&experience=power-bi",
+                                    "key": "RFR_FGS"
+                                },
+                                {
+                                    "name": "Excel Pivots",
+                                    "url": "https://app.powerbi.com/groups/me/apps/1322d6e0-d669-40cc-a7b4-5845e1e2216c/reports/ae5dd67f-743a-4557-8c92-035a53dc5d3a/ReportSectiondbf8d95af3644780739c?chromeless=1&experience=power-bi",
+                                    "key": "RFR_EP"
+                                }
+                            ]
+                        },
+                        {
+                            "group": "Restated Financial Matrix Dashboards",
+                            "items": [
+                                {
+                                    "name": "Commercial",
+                                    "url": "https://app.powerbi.com/groups/me/apps/ec71eb77-7e02-45d6-95ea-981412d42ffe/reports/a531bbfb-39b0-4788-8d82-b05f0fb34fe1/ReportSection117a2e3ba184e0062edc?chromeless=1&experience=power-bi",
+                                    "key": "RFR_MTRX_COMM"
+                                },
+                                {
+                                    "name": "Medicaid",
+                                    "url": "https://app.powerbi.com/groups/me/apps/acffec93-80ce-46c2-afd6-827743cd8f82/reports/91a96550-5b71-4053-9a60-00e92bbc05c6/ReportSection117a2e3ba184e0062edc?chromeless=1&experience=power-bi",
+                                    "key": "RFR_MTRX_MEDD"
+                                },
+                                {
+                                    "name": "Medicare ",
+                                    "url": "https://app.powerbi.com/groups/me/apps/d4be157a-45c3-4881-a9dc-90c47fa58ded/reports/0712f9b0-2eb0-42cf-8c18-67f15910d0fa/ReportSection117a2e3ba184e0062edc?chromeless=1&experience=power-bi",
+                                    "key": "RFR_MTRX_MEDC"
+                                },
+                                {
+                                    "name": "FGS",
+                                    "url": "https://app.powerbi.com/groups/me/apps/aed37e92-abfa-49c7-9601-f4298208a1cd/reports/79f5d134-f3a8-4bbc-b379-24ac59c1316b/ReportSectionddf08d1201a63a566093?chromeless=1&experience=power-bi",
+                                    "key": "RFR_MTRX_FGS"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "app_name": "Cost of Care",
+                    "children": [
+                        {
+                            "group": "Cost of Care Visual",
+                            "items": [
+                                {
+                                    "name": "Commercial",
+                                    "url": "https://app.powerbi.com/groups/me/apps/ec71eb77-7e02-45d6-95ea-981412d42ffe/reports/5c932fee-b70d-42c3-b0ba-34fcea029be2/ReportSection?chromeless=1&experience=power-bi",
+                                    "key": "COC_VISUAL_COMM"
+                                },
+                                {
+                                    "name": "Medicaid",
+                                    "url": "https://app.powerbi.com/groups/me/apps/acffec93-80ce-46c2-afd6-827743cd8f82/reports/279e437b-c2b4-4856-a439-8f08795e47fa/ReportSection?chromeless=1&experience=power-bi",
+                                    "key": "COC_VISUAL_MEDD"
+                                },
+                                {
+                                    "name": "Medicare ",
+                                    "url": "https://app.powerbi.com/groups/me/apps/d4be157a-45c3-4881-a9dc-90c47fa58ded/reports/e4263d3e-0524-4ec9-bbb4-f409f344c5a2/ReportSection?chromeless=1&experience=power-bi",
+                                    "key": "COC_VISUAL_MEDC"
+                                },
+                                {
+                                    "name": "FGS",
+                                    "url": "https://app.powerbi.com/groups/me/apps/aed37e92-abfa-49c7-9601-f4298208a1cd/reports/7a7342f5-985c-46fb-bf84-2a7022f7f43c/ReportSection?chromeless=1&experience=power-bi",
+                                    "key": "COC_VISUAL_FGS"
+                                },
+                                {
+                                    "name": "Excel Pivots",
+                                    "url": "https://app.powerbi.com/groups/me/apps/1322d6e0-d669-40cc-a7b4-5845e1e2216c/reports/ae5dd67f-743a-4557-8c92-035a53dc5d3a/ReportSectionf296cb6380367f1f3b0a?chromeless=1&experience=power-bi",
+                                    "key": "COC_VISUAL_EP"
+                                }
+                            ]
+                        },
+                        {
+                            "group": "Cost of Care Matrix",
+                            "items": [
+                                {
+                                    "name": "Commercial",
+                                    "url": "https://app.powerbi.com/groups/me/apps/ec71eb77-7e02-45d6-95ea-981412d42ffe/reports/4a36cdb4-ad25-4322-81b7-2f4d36a0b762/ReportSection1ec021b5bc815baa2ff6?chromeless=1&experience=power-bi",
+                                    "key": "COC_MTRX_COMM"
+                                },
+                                {
+                                    "name": "Medicaid",
+                                    "url": "https://app.powerbi.com/groups/me/apps/acffec93-80ce-46c2-afd6-827743cd8f82/reports/934b366f-ca55-4bc7-8e84-91f4574b3c5f/ReportSection1ec021b5bc815baa2ff6?chromeless=1&experience=power-bi",
+                                    "key": "COC_MTRX_MEDD"
+                                },
+                                {
+                                    "name": "Medicare ",
+                                    "url": "https://app.powerbi.com/groups/me/apps/d4be157a-45c3-4881-a9dc-90c47fa58ded/reports/b32c798a-1f16-4a0b-bdb6-5689917525d9/ReportSection1ec021b5bc815baa2ff6?chromeless=1&experience=power-bi",
+                                    "key": "COC_MTRX_MEDC"
+                                },
+                                {
+                                    "name": "FGS",
+                                    "url": "https://app.powerbi.com/groups/me/apps/aed37e92-abfa-49c7-9601-f4298208a1cd/reports/ad8a9350-7f56-438c-85b4-51f2fd1fc2e9/ReportSection1ec021b5bc815baa2ff6?chromeless=1&experience=power-bi",
+                                    "key": "COC_MTRX_FGS"
+                                }
+                            ]
+                        },
+                        {
+                            "group": "Covid 19",
+                            "items": [
+                                {
+                                    "name": "Commercial",
+                                    "url": "https://app.powerbi.com/groups/me/apps/ec71eb77-7e02-45d6-95ea-981412d42ffe/reports/bcf2f938-beb0-4b55-b5f5-feb5ad1d74c3/ReportSectione207ffb807a66a0415a5?chromeless=1&experience=power-bi",
+                                    "key": "COC_CVD_COMM"
+                                },
+                                {
+                                    "name": "Medicaid",
+                                    "url": "https://app.powerbi.com/groups/me/apps/acffec93-80ce-46c2-afd6-827743cd8f82/reports/ec840cb5-a3f9-43ad-8c03-0380d8c143f9/ReportSectione207ffb807a66a0415a5?chromeless=1&experience=power-bi",
+                                    "key": "COC_CVD_MEDD"
+                                },
+                                {
+                                    "name": "Medicare ",
+                                    "url": "https://app.powerbi.com/groups/me/apps/d4be157a-45c3-4881-a9dc-90c47fa58ded/reports/ba49ed63-52b6-4c80-8114-adecefb2bb1f/ReportSectione207ffb807a66a0415a5?chromeless=1&experience=power-bi",
+                                    "key": "COC_CVD_MEDC"
+                                },
+                                {
+                                    "name": "Excel Pivots",
+                                    "url": "https://app.powerbi.com/groups/me/apps/1322d6e0-d669-40cc-a7b4-5845e1e2216c/reports/ae5dd67f-743a-4557-8c92-035a53dc5d3a/ReportSection886c1a7e81e9a25aff53?chromeless=1&experience=power-bi",
+                                    "key": "COC_CVD_EP"
+                                }
+                            ]
+                        },
+                        {
+                            "group": "Clinical Condition",
+                            "items": [
+                                {
+                                    "name": "Commercial",
+                                    "url": "https://app.powerbi.com/groups/me/apps/ec71eb77-7e02-45d6-95ea-981412d42ffe/reports/3f4ffb0c-3927-42f9-934a-c6134f863d86/ReportSection05a3e2dbe157b193e127?chromeless=1&experience=power-bi",
+                                    "key": "COC_CCON_COMM"
+                                },
+                                {
+                                    "name": "Medicaid",
+                                    "url": "https://app.powerbi.com/groups/me/apps/acffec93-80ce-46c2-afd6-827743cd8f82/reports/575f76e9-082d-41b3-845a-cebfbf9afb17/ReportSection05a3e2dbe157b193e127?chromeless=1&experience=power-bi",
+                                    "key": "COC_CCON_MEDD"
+                                },
+                                {
+                                    "name": "Medicare ",
+                                    "url": "https://app.powerbi.com/groups/me/apps/d4be157a-45c3-4881-a9dc-90c47fa58ded/reports/a5a1441b-7b6a-4738-9531-c3ee02f13754/ReportSection05a3e2dbe157b193e127?chromeless=1&experience=power-bi",
+                                    "key": "COC_CCON_MEDC"
+                                },
+                                {
+                                    "name": "FGS",
+                                    "url": "https://app.powerbi.com/groups/me/apps/aed37e92-abfa-49c7-9601-f4298208a1cd/reports/8ac8897a-99f4-4b9a-ad1e-a2d2ea3bc73a/ReportSection05a3e2dbe157b193e127?chromeless=1&experience=power-bi",
+                                    "key": "COC_CCON_FGS"
+                                },
+                                {
+                                    "name": "Excel Pivots",
+                                    "url": "https://app.powerbi.com/groups/me/apps/1322d6e0-d669-40cc-a7b4-5845e1e2216c/reports/ae5dd67f-743a-4557-8c92-035a53dc5d3a/ReportSectionf0c2537f5d2014ae9444?chromeless=1&experience=power-bi",
+                                    "key": "COC_CCON_EP"
+                                }
+                            ]
+                        },
+                        {
+                            "group": "Oncology",
+                            "items": [
+                                {
+                                    "name": "Commercial",
+                                    "url": "https://app.powerbi.com/groups/me/apps/ec71eb77-7e02-45d6-95ea-981412d42ffe/reports/87cd0209-464c-436e-9a51-34bf6200abe3/ReportSection05a3e2dbe157b193e127?chromeless=1&experience=power-bi",
+                                    "key": "COC_ONC_COMM"
+                                },
+                                {
+                                    "name": "Medicaid",
+                                    "url": "https://app.powerbi.com/groups/me/apps/acffec93-80ce-46c2-afd6-827743cd8f82/reports/428e7b68-c679-4193-8019-6575bc0f98b5/ReportSection05a3e2dbe157b193e127?chromeless=1&experience=power-bi",
+                                    "key": "COC_ONC_MEDD"
+                                },
+                                {
+                                    "name": "Medicare ",
+                                    "url": "https://app.powerbi.com/groups/me/apps/d4be157a-45c3-4881-a9dc-90c47fa58ded/reports/341a6e0a-5463-4f0d-a480-747bb9d26153/ReportSection05a3e2dbe157b193e127?chromeless=1&experience=power-bi",
+                                    "key": "COC_ONC_MEDC"
+                                },
+                                {
+                                    "name": "FGS",
+                                    "url": "https://app.powerbi.com/groups/me/apps/aed37e92-abfa-49c7-9601-f4298208a1cd/reports/5aab8612-1791-4be1-a9da-355f0802a3cd/ReportSection05a3e2dbe157b193e127?chromeless=1&experience=power-bi",
+                                    "key": "COC_ONC_FGS"
+                                },
+                                {
+                                    "name": "Excel Pivots",
+                                    "url": "https://app.powerbi.com/groups/me/apps/1322d6e0-d669-40cc-a7b4-5845e1e2216c/reports/ae5dd67f-743a-4557-8c92-035a53dc5d3a/ReportSection8aa280dad23a0ef4e22a?chromeless=1&experience=power-bi",
+                                    "key": "COC_ONC_EP"
+                                }
+                            ]
+                        },
+                        {
+                            "group": "Co-Morbid",
+                            "items": [
+                                {
+                                    "name": "Commercial",
+                                    "url": "https://app.powerbi.com/groups/me/apps/ec71eb77-7e02-45d6-95ea-981412d42ffe/reports/c9f7f0c8-cd73-4e09-abf0-c5cb7be64a8b/ReportSection05a3e2dbe157b193e127?chromeless=1&experience=power-bi",
+                                    "key": "COC_CMO_COMM"
+                                },
+                                {
+                                    "name": "FGS",
+                                    "url": "https://app.powerbi.com/groups/me/apps/aed37e92-abfa-49c7-9601-f4298208a1cd/reports/2262c011-d046-431c-be08-70736546cb98/ReportSection05a3e2dbe157b193e127?chromeless=1&experience=power-bi",
+                                    "key": "COC_CMO_FGS"
+                                }
+                            ]
+                        },
+                        {
+                            "group": "Top Spend Analysis",
+                            "items": [
+                                {
+                                    "name": "Commercial",
+                                    "url": "https://app.powerbi.com/groups/me/apps/ec71eb77-7e02-45d6-95ea-981412d42ffe/reports/ce302372-a5c6-4cad-bce1-caa27453c622/ReportSection?chromeless=1&experience=power-bi",
+                                    "key": "COC_TSA_COMM"
+                                },
+                                {
+                                    "name": "Medicaid",
+                                    "url": "https://app.powerbi.com/groups/me/apps/acffec93-80ce-46c2-afd6-827743cd8f82/reports/1d52a305-8eb9-4386-815e-f52cb866b783/ReportSection?chromeless=1&experience=power-bi",
+                                    "key": "COC_TSA_MEDD"
+                                },
+                                {
+                                    "name": "Medicare ",
+                                    "url": "https://app.powerbi.com/groups/me/apps/d4be157a-45c3-4881-a9dc-90c47fa58ded/reports/141b1fa5-d0ab-4054-a58a-9bb30371494b/ReportSection?chromeless=1&experience=power-bi",
+                                    "key": "COC_TSA_MEDC"
+                                },
+                                {
+                                    "name": "FGS",
+                                    "url": "https://app.powerbi.com/groups/me/apps/aed37e92-abfa-49c7-9601-f4298208a1cd/reports/ac836f47-9094-4040-bd79-faa3f18e2f7c/ReportSection?chromeless=1&experience=power-bi",
+                                    "key": "COC_TSA_FGS"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "app_name": "Capitation",
+                    "children": [
+                        {
+                            "name": "Commercial",
+                            "url": "https://app.powerbi.com/groups/me/apps/ec71eb77-7e02-45d6-95ea-981412d42ffe/reports/fb3d32b4-d011-4928-88bb-6f5ba95960f6/ReportSection05a3e2dbe157b193e127?chromeless=1&experience=power-bi",
+                            "key": "CPTN_COMM"
+                        },
+                        {
+                            "name": "Medicaid",
+                            "url": "https://app.powerbi.com/groups/me/apps/acffec93-80ce-46c2-afd6-827743cd8f82/reports/a13f1016-0c88-4c5d-8fa4-b17d09c6ba7f/ReportSection05a3e2dbe157b193e127?chromeless=1&experience=power-bi",
+                            "key": "CPTN_MEDD"
+                        },
+                        {
+                            "name": "Medicare ",
+                            "url": "https://app.powerbi.com/groups/me/apps/d4be157a-45c3-4881-a9dc-90c47fa58ded/reports/7b4dd5d0-6849-4178-a1f4-9cd00858eb4e/ReportSection05a3e2dbe157b193e127?chromeless=1&experience=power-bi",
+                            "key": "CPTN_MEDC"
+                        },
+                        {
+                            "name": "FGS",
+                            "url": "https://app.powerbi.com/groups/me/apps/aed37e92-abfa-49c7-9601-f4298208a1cd/reports/ce1bc574-79e5-4081-a463-66978e0aebca/ReportSection05a3e2dbe157b193e127?chromeless=1&experience=power-bi",
+                            "key": "CPTN_FGS"
+                        },
+                        {
+                            "name": "Excel Pivots",
+                            "url": "https://app.powerbi.com/groups/me/apps/1322d6e0-d669-40cc-a7b4-5845e1e2216c/reports/ae5dd67f-743a-4557-8c92-035a53dc5d3a/ReportSectionc6cab801ecf0a0c2e5d5?chromeless=1&experience=power-bi",
+                            "key": "CPTN_EP"
+                        }
+                    ]
+                },
+                {
+                    "app_name": "Specialty RX",
+                    "children": [
+                        {
+                            "name": "Speciality Pharmacy",
+                            "url": "https://app.powerbi.com/groups/me/apps/f4faff8c-639b-43ed-90b8-1845dca2516a/reports/c962f5c9-100c-4f5a-b3e7-5c5e4083017f/ReportSection05a3e2dbe157b193e127?ctid=be8c08f2-ac07-442c-9a46-ebeeeb5bd4d7&chromeless=1&experience=power-bi",
+                            "key": "SPECIALTY_PHAR"
+                        },
+                        {
+                            "name": "Excel Pivots",
+                            "url": "https://app.powerbi.com/groups/me/apps/1322d6e0-d669-40cc-a7b4-5845e1e2216c/reports/ae5dd67f-743a-4557-8c92-035a53dc5d3a/ReportSectionb05ec9df19734312d099?chromeless=1&experience=power-bi",
+                            "key": "SPECIALTY_EP"
+                        }
+                    ]
+                },
+                {
+                    "app_name": "Trend",
+                    "children": [
+                        {
+                            "group": "TBD",
+                            "items": [
+                                {
+                                    "name": "TBD",
+                                    "url": "NA",
+                                    "key": "TBD"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "category": "IDEATION & INTERVENTIONS",
+            "apps": [
+                {
+                    "app_name": "Ideation Engine ",
+                    "children": [
+                        {
+                            "name": "Main",
+                            "url": "https://dev.cocai.ideation.elevancehealth.com/",
+                            "key": "TBD"
+                        }
+                    ]
+                },
+                {
+                    "app_name": "Provider Viewpoint",
+                    "children": [
+                        {
+                            "group": "TBD",
+                            "items": [
+                                {
+                                    "name": "TBD",
+                                    "url": "NA",
+                                    "key": "TBD"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "app_name": "CAO",
+                    "children": [
+                        {
+                            "group": "TBD",
+                            "items": [
+                                {
+                                    "name": "TBD",
+                                    "url": "NA",
+                                    "key": "TBD"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "app_name": "Policy Comparison",
+                    "children": [
+                        {
+                            "group": "TBD",
+                            "items": [
+                                {
+                                    "name": "TBD",
+                                    "url": "NA",
+                                    "key": "TBD"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "app_name": "Micro Trend",
+                    "children": [
+                        {
+                            "group": "TBD",
+                            "items": [
+                                {
+                                    "name": "TBD",
+                                    "url": "NA",
+                                    "key": "TBD"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "category": "SAVINGS",
+            "apps": [
+                {
+                    "app_name": "Impact Tracking",
+                    "children": [
+                        {
+                            "group": "TBD",
+                            "items": [
+                                {
+                                    "name": "TBD",
+                                    "url": "NA",
+                                    "key": "TBD"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "app_name": "Cost of Care Tracker",
+                    "children": [
+                        {
+                            "group": "TBD",
+                            "items": [
+                                {
+                                    "name": "TBD",
+                                    "url": "NA",
+                                    "key": "TBD"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "category": "Quality & Health Equity",
+            "apps": [
+                {
+                    "app_name": "Quail",
+                    "children": [
+                        {
+                            "group": "TBD",
+                            "items": [
+                                {
+                                    "name": "TBD",
+                                    "url": "https://elevancehealth-prod.thoughtspot.cloud/#/pinboard/a425922f-2b18-4fbd-aed0-a73f2705f42b",
+                                    "key": "TBD"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "app_name": "Up Coming",
+                    "children": [
+                        {
+                            "group": "TBD",
+                            "items": [
+                                {
+                                    "name": "TBD",
+                                    "url": "https://elevancehealth-prod.thoughtspot.cloud/#/pinboard/539c5160-5c02-4aac-8d99-3c241b11e1e4",
+                                    "key": "TBD"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "category": "INTELLIGENT INQUIRY",
+            "apps": [
+                {
+                    "app_name": "IntelliQ",
+                    "children": [
+                        {
+                            "group": "TBD",
+                            "items": [
+                                {
+                                    "name": "TBD",
+                                    "url": "NA",
+                                    "key": "TBD"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "app_name": "Operational Analytics",
+                    "children": [
+                        {
+                            "group": "TBD",
+                            "items": [
+                                {
+                                    "name": "TBD",
+                                    "url": "NA",
+                                    "key": "TBD"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

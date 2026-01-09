@@ -1,0 +1,20 @@
+:root {
+  /* Primary Palette */
+  --color-navy: #1A3673;
+  --color-cyan: #44B8F3;
+  --color-white: #FFFFFF;
+  --color-text-dark: #231E33;
+  
+  /* Secondary Palette */
+  --color-turquoise: #00BBBA;
+  --color-terra-cotta: #E3725F;
+  
+  /* Text-Only Accessible Utils */
+  --color-text-cyan: #0C7DB6;
+  --color-text-turquoise: #028283;
+  --color-text-terra-cotta: #D04348;
+
+  /* Neutrals */
+  --color-bg-light: #F8FAFC; /* Slate-50 approx */
+  --color-border: #E2E8F0; /* Slate-200 approx */
+}

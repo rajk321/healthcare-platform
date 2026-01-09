@@ -1,0 +1,46 @@
+{
+    "heatmap": [
+        {
+            "tos_group": "IP Med/Surg",
+            "commercial_individual": ">>>",
+            "commercial_local": "<",
+            "medicaid": "-",
+            "medicare_advantage": ">>>"
+        },
+        {
+            "tos_group": "IP BH",
+            "commercial_individual": "<",
+            "commercial_local": "<",
+            "medicaid": ">>>",
+            "medicare_advantage": ">>"
+        },
+        {
+            "tos_group": "Medical Specialty Rx",
+            "commercial_individual": "-",
+            "commercial_local": "<",
+            "medicaid": ">>>",
+            "medicare_advantage": "<"
+        },
+        {
+            "tos_group": "OP Surg",
+            "commercial_individual": ">>>",
+            "commercial_local": ">>>",
+            "medicaid": "-",
+            "medicare_advantage": ">"
+        },
+        {
+            "tos_group": "OP ER",
+            "commercial_individual": ">>",
+            "commercial_local": ">>>",
+            "medicaid": "<",
+            "medicare_advantage": ">>"
+        },
+        {
+            "tos_group": "Phys - PCP",
+            "commercial_individual": ">>",
+            "commercial_local": ">>",
+            "medicaid": "<",
+            "medicare_advantage": "-"
+        }
+    ]
+}

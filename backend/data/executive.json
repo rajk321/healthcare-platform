@@ -1,0 +1,77 @@
+{
+    "kpis": [
+        {
+            "label": "Member Months",
+            "value": "4.59M",
+            "trend": "-33.7k | -0.7%",
+            "status": "down-bad"
+        },
+        {
+            "label": "Revenue PMPM",
+            "value": "$669.78",
+            "trend": "+$42.68 | 6.8%",
+            "status": "up-good"
+        },
+        {
+            "label": "Expense Paid PMPM",
+            "value": "$679.16",
+            "trend": "+$54.46 | 8.7%",
+            "status": "up-bad"
+        },
+        {
+            "label": "Expense Allowed PMPM",
+            "value": "$807.44",
+            "trend": "+$75.99 | 10.4%",
+            "status": "up-bad"
+        },
+        {
+            "label": "Gross Margin PMPM",
+            "value": "-$9.38",
+            "trend": "-$11.78",
+            "status": "down-bad"
+        },
+        {
+            "label": "MLR",
+            "value": "101.4%",
+            "trend": "+180 bps",
+            "status": "up-bad"
+        }
+    ],
+    "pmpm_table": [
+        {
+            "tos": "IP",
+            "prior": "$137.22",
+            "current": "$142.97",
+            "diff": "$5.75",
+            "diff_pct": "4.2%"
+        },
+        {
+            "tos": "OP",
+            "prior": "$239.94",
+            "current": "$273.57",
+            "diff": "$33.63",
+            "diff_pct": "14.0%"
+        },
+        {
+            "tos": "Phys",
+            "prior": "$167.43",
+            "current": "$185.67",
+            "diff": "$18.24",
+            "diff_pct": "10.9%"
+        },
+        {
+            "tos": "Pharmacy Net Rebates",
+            "prior": "$187.73",
+            "current": "$206.20",
+            "diff": "$18.47",
+            "diff_pct": "9.8%"
+        },
+        {
+            "tos": "Capitation/Vendor",
+            "prior": "$1.63",
+            "current": "$1.89",
+            "diff": "$0.26",
+            "diff_pct": "16.0%"
+        }
+    ]
+}

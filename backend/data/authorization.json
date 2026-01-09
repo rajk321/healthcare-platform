@@ -1,0 +1,9 @@
+{
+    "subject": "OP Imaging",
+    "insight": "Override rate increased 7% -> 13%.",
+    "impact": "Neutralized 42% of expected savings.",
+    "root_cause": "Inconsistent criteria in Authorization Policy CP-2026.",
+    "actions": [
+        "Trigger Intervention"
+    ]
+}
